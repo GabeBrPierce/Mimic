@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mimic",
+  "version": "${version}",
+  "name": "Mimic",
+  "description": "Records how you actually play -- every key, mouse movement, menu click, chat line and the world state around you -- into per-task episodes, as training data for human-like automation.",
+  "authors": ["gabri"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.mimic.MimicClient"]
+  },
+  "mixins": ["mimic.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "~26.3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.mimic.mixin",
+  "client": [
+    "KeyboardHandlerMixin",
+    "MouseHandlerMixin",
+    "ContainerScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
