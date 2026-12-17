@@ -14,7 +14,7 @@ import net.fabricmc.fabric.api.client.command.v2.ClientCommands;
 import net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
-import net.minecraft.commands.SharedSuggestionProvider;
+import net.minecraft.commands.suggestions.SuggestionContext;
 import net.minecraft.commands.arguments.IdentifierArgument;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -57,7 +57,7 @@ public final class NavCommands {
                         .then(ClientCommands.literal("goto")
                                 .then(ClientCommands.literal("block").then(withOpts(
                                         ClientCommands.argument("block", IdentifierArgument.id())
-                                                .suggests((c, b) -> SharedSuggestionProvider.suggestResource(BuiltInRegistries.BLOCK.keySet(), b)),
+                                                .suggests((c, b) -> SuggestionContext.suggestResource(BuiltInRegistries.BLOCK.keySet(), b)),
                                         NavCommands::runGotoBlock)))
                                 .then(xyz(withOpts(ClientCommands.argument("z", StringArgumentType.word()), NavCommands::runGoto))))
                         .then(ClientCommands.literal("route")

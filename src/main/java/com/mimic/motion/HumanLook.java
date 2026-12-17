@@ -97,7 +97,7 @@ public final class HumanLook {
         LocalPlayer p = Minecraft.getInstance().player;
         if (p == null) return;
         double dyaw = Mth.wrapDegrees(targetYaw - p.getYRot());
-        double dpitch = Mth.clamp(targetPitch, -90, 90) - p.getXRot();
+        double dpitch = Math.clamp(targetPitch, -90, 90) - p.getXRot();
         plan = makePlan(dyaw, dpitch, walking, true);
     }
 

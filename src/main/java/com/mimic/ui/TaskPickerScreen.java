@@ -185,7 +185,8 @@ public final class TaskPickerScreen extends Screen implements MimicScreen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor g) {
+        int mouseX = g.mouseX(), mouseY = g.mouseY();
         g.fill(0, 0, width, height, 0xD0101010);
         int total = TaskCatalog.all().size();
         g.text(font, String.format("Mimic tasks - %d/%d done - episodes: %d ok, %d failed",
@@ -247,7 +248,7 @@ public final class TaskPickerScreen extends Screen implements MimicScreen {
             g.text(font, "Select a task on the left.", dx, dy, 0xFF808080);
         }
 
-        super.extractRenderState(g, mouseX, mouseY, partialTick);
+        super.extractRenderState(g);
     }
 
     private static int catColor(String cat) {

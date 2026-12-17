@@ -4,6 +4,7 @@
   "client": [
     "KeyboardHandlerMixin",
     "MouseHandlerMixin",
+    "MouseHandlerAccessor",
     "ContainerScreenMixin"
   ],
   "injectors": {

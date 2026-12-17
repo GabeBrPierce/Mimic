@@ -50,7 +50,8 @@ public final class EndTaskScreen extends Screen implements MimicScreen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor g, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor g) {
+        int mouseX = g.mouseX(), mouseY = g.mouseY();
         g.fill(0, 0, width, height, 0xC0101010);
         Task t = Recorder.task();
         int cx = width / 2;
@@ -64,6 +65,6 @@ public final class EndTaskScreen extends Screen implements MimicScreen {
             String c = "cmd: " + t.cmd;
             g.text(font, c, cx - font.width(c) / 2, y + 26, 0xFF88CCFF);
         }
-        super.extractRenderState(g, mouseX, mouseY, partialTick);
+        super.extractRenderState(g);
     }
 }

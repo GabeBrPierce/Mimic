@@ -1,5 +1,6 @@
 package com.mimic.rec;
 
+import com.mimic.mixin.MouseHandlerAccessor;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 import com.mimic.task.Progress;
@@ -250,9 +251,9 @@ public final class Recorder {
         o.addProperty("a", action);
         o.addProperty("b", info.button());
         o.addProperty("m", info.modifiers());
-        o.addProperty("x", J.r(mc.mouseHandler.xpos(), 1));
-        o.addProperty("y", J.r(mc.mouseHandler.ypos(), 1));
-        MouseButtonEvent mbe = new MouseButtonEvent(mc.mouseHandler.xpos(), mc.mouseHandler.ypos(), info);
+        o.addProperty("x", J.r(((MouseHandlerAccessor) mc.mouseHandler).mimic$xpos(), 1));
+        o.addProperty("y", J.r(((MouseHandlerAccessor) mc.mouseHandler).mimic$ypos(), 1));
+        MouseButtonEvent mbe = new MouseButtonEvent(((MouseHandlerAccessor) mc.mouseHandler).mimic$xpos(), ((MouseHandlerAccessor) mc.mouseHandler).mimic$ypos(), info);
         JsonArray binds = null;
         for (KeyMapping km : mc.options.keyMappings) {
             if (km.matchesMouse(mbe)) {

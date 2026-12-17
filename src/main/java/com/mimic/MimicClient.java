@@ -119,7 +119,7 @@ public final class MimicClient implements ClientModInitializer {
     private static void hookSoundsOnce(Minecraft mc) {
         if (soundHooked || mc.getSoundManager() == null) return;
         soundHooked = true;
-        mc.getSoundManager().addListener((sound, events, range) -> {
+        mc.getSoundManager().addListener((sound, events, range, loaded) -> {
             try {
                 Recorder.onSound(sound);
             } catch (RuntimeException ignored) {

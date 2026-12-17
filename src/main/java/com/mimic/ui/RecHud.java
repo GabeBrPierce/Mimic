@@ -21,7 +21,7 @@ public final class RecHud {
     }
 
     public static void register() {
-        HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("mimic", "rec_hud"), (g, tracker) -> {
+        HudElementRegistry.addLast(Identifier.fromNamespaceAndPath("mimic", "rec_hud"), g -> {
             Minecraft mc = Minecraft.getInstance();
             Font font = mc.font;
             int x = 4, y = 4;
