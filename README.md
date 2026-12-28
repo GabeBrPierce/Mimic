@@ -1,6 +1,6 @@
 # Mimic
 
-A client-side Fabric mod for **Minecraft 26.4** that records how you actually play: every key,
+A client-side Fabric mod for **Minecraft 26.4 and 26.4.1** that records how you actually play: every key,
 every mouse movement at full device rate, every menu click, every chat line and command, and the
 world around you (what you're looking at, nearby blocks and mobs, sounds, damage, inventory). It
 saves each attempt at a task as one **episode** file.
@@ -22,8 +22,8 @@ instead of snapping its view and walking in straight lines.
 
 ## Requirements
 
-- Minecraft **26.4** (Java Edition), client side only
-- Fabric Loader ≥ 0.20.1 and Fabric API 0.169.4+26.4
+- Minecraft **26.4** or **26.4.1** (Java Edition), client side only
+- Fabric Loader ≥ 0.20.1 and the Fabric API build for your version (0.169.4+26.4 or 0.170.1+26.4.1)
 - JDK 25 to build; Python 3 for the tools in `tools/`
 
 ## Install
@@ -37,7 +37,7 @@ instead of snapping its view and walking in straight lines.
    ```
 
    The jar is `build/libs/mimic-0.1.0.jar`.
-2. Put it in your 26.4 instance's `mods/` folder along with Fabric API.
+2. Put it in your 26.4 or 26.4.1 instance's `mods/` folder along with Fabric API.
 
 ## Use
 
