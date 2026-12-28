@@ -4,7 +4,12 @@
   "version": "${version}",
   "name": "Mimic",
   "description": "Records how you actually play -- every key, mouse movement, menu click, chat line and the world state around you -- into per-task episodes, as training data for human-like automation.",
-  "authors": ["gabri"],
+  "authors": ["GabeBrPierce"],
+  "contact": {
+    "homepage": "https://github.com/GabeBrPierce/Mimic",
+    "sources": "https://github.com/GabeBrPierce/Mimic",
+    "issues": "https://github.com/GabeBrPierce/Mimic/issues"
+  },
   "license": "MIT",
   "environment": "client",
   "entrypoints": {

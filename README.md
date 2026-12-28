@@ -256,3 +256,7 @@ src/main/resources/assets/mimic/
 tools/
   gen_tasks.py, analyze_motion.py, episode_summary.py
 ```
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
